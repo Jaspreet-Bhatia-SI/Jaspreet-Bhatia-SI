@@ -132,17 +132,6 @@ For me, technology isn’t just about writing code—it’s about finding the mo
   *Architected an AI pipeline using LangChain to chunk, embed, and retrieve data from PDFs. Deployed semantic search capabilities to deliver highly accurate, context-aware responses to user queries.*
 </details>
 
-<details>
-  <summary><b>3. ResQ-AI</b></summary>
-  <br />
-  An AI-powered emergency response and disaster management assistance system.
-
-  | Stack | Scale | Performance | Security | Impact | Repository |
-  | :--- | :--- | :--- | :--- | :--- | :--- |
-  | Python, PyTorch, Streamlit, Cloud | Predictive | Real-time AI | Encrypted pipelines | Enhances crisis response | [View Source](https://github.com/Jaspreet-Bhatia-SI/ResQ-AI) |
-  
-  *Engineered predictive models using Deep Learning to forecast incident impact. Built an interactive Streamlit dashboard for real-time monitoring and resource allocation during critical situations.*
-</details>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
 
